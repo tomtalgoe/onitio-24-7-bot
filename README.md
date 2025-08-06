@@ -13,7 +13,12 @@ Formålet med prosjektet var å utforske en automatisert og API-basert løsning 
 - Slack Webhooks
 - Pushover API
 
-'code' print("hello world") 'code'
+```python
+# This is a Python code block
+def greet(name):
+    return f"Hello, {name}!"
+
+print(greet("World"))
 
 ## 📄 Rapport og dokumentasjon
 🗂 Sluttrapporten med alle funn og refleksjoner ligger separat og følger med som PDF eller Word-dokument.
