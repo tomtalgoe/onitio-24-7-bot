@@ -13,6 +13,8 @@ Formålet med prosjektet var å utforske en automatisert og API-basert løsning 
 - Slack Webhooks
 - Pushover API
 
+'code' print("Hello world*) 'code'
+
 ## 📄 Rapport og dokumentasjon
 🗂 Sluttrapporten med alle funn og refleksjoner ligger separat og følger med som PDF eller Word-dokument.
 
