@@ -1,4 +1,5 @@
 <img width="208" height="59" alt="image" src="https://github.com/user-attachments/assets/efb9523c-280a-4802-9dab-7e5324e126b8" />
+
 # 24/7 Monitoring BOT – Teknisk Supplement
 
 Dette repoet er et teknisk supplement til sluttrapporten for mitt internship hos Onitio IT Operations sommeren 2025.
