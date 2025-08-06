@@ -17,3 +17,7 @@ Formålet med prosjektet var å utforske en automatisert og API-basert løsning 
 🗂 Sluttrapporten med alle funn og refleksjoner ligger separat og følger med som PDF eller Word-dokument.
 
 > Dette repoet er ment som en dokumentert teknisk base for videre utvikling eller vurdering.
+
+
+> Notat til meg selv. Under Vasrlingskanaler, GITHUBLINK: hvor vurderingen til romenerne som jeg analyserer.
+> Notat til meg selv. Under Hierarcy parent/child. Code-snippet av hierarcy systemet, python kode + json eksempel.
