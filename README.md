@@ -1,6 +1,6 @@
 <img width="208" height="59" alt="image" src="https://github.com/user-attachments/assets/efb9523c-280a-4802-9dab-7e5324e126b8" />
 
-# 24/7 Monitoring BOT – Teknisk Supplement
+# 24/7 Monitoring BOT
 
 Dette repoet er et teknisk supplement til sluttrapporten for mitt internship hos Onitio IT Operations sommeren 2025.
 Formålet med prosjektet var å utforske en automatisert og API-basert løsning for 24/7-overvåkning, med vekt på bedre alert-håndtering, integrasjon med ServiceNow og redusert avhengighet av manuell varsling.
