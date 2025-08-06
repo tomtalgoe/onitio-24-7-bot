@@ -19,6 +19,7 @@ def greet(name):
     return f"Hello, {name}!"
 
 print(greet("World"))
+'''
 
 ## 📄 Rapport og dokumentasjon
 🗂 Sluttrapporten med alle funn og refleksjoner ligger separat og følger med som PDF eller Word-dokument.
