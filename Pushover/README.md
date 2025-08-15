@@ -18,6 +18,7 @@ Dette prosjektet er en prototype for å teste Pushover-integrasjon. Hovedmålet 
 Dette er kun en proof-of-concept for å vurdere Pushover som varslingsløsning. Ingen produksjonsklar kode. Bruk gjenre som utgangspunkt.
 
 ## Config.json
+
 '''json
 {
   "log_file": "alerts.log",
@@ -27,6 +28,7 @@ Dette er kun en proof-of-concept for å vurdere Pushover som varslingsløsning. 
   "pushover_user": "xxxxxxxxxxxxxxxxxxxxxxxxxxx"
 }
 '''
+
 ## Kontakt
 
 For spørsmål, kontakt tom.talgo@onitio.com
