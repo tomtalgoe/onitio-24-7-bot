@@ -1,0 +1,59 @@
+[2025-06-16 16:55:33] IP: 127.0.0.1 | Status: 200 | Message: Test alert
+[2025-06-16 17:01:55] Supervisor test triggered from /home
+[2025-06-16 17:01:55] Sent to user: your_user_key_here | Status: 400 | Pushover Response: {'token': 'invalid', 'errors': ['application token is invalid, see https://pushover.net/api'], 'status': 0, 'request': 'a19e1fb5-c0d3-4e24-b3b9-413499f6406d'}
+[2025-06-16 17:09:50] Flask Pushover Alert Server started
+[2025-06-16 17:10:23] test triggered from /home
+[2025-06-16 17:10:24] Sent to user: udg3ji77ctjv1mwzewa3ivdyrwtqga | Status: 200 | Pushover Response: {'receipt': 'rz3r79gv5xw3ehmxh66tzv1z5tkozj', 'status': 1, 'request': 'e3d96670-ecfb-4c84-b84d-95e86af796d9'}
+[2025-06-16 17:13:12] Flask Pushover Alert Server shut down
+[2025-06-16 17:13:33] Flask Pushover Alert Server started
+[2025-06-16 17:13:43] test triggered from /home
+[2025-06-16 17:13:43] Sent to user: udg3ji77ctjv1mwzewa3ivdyrwtqga | Status: 200 | Receipt ID: r3vou54wtttjtbfi3xbft2rpex6qtt
+[2025-06-16 17:14:39] Triggered by IP: 127.0.0.1 | Message: Test alert
+[2025-06-16 17:14:39] Sent to user: udg3ji77ctjv1mwzewa3ivdyrwtqga | Status: 200 | Receipt ID: rgzq5nkonup8fmptkddp5qwo1pozuf
+[2025-06-16 17:15:54] Alert acknowledged at 2025-06-16 17:15:43 by user udg3ji77ctjv1mwzewa3ivdyrwtqga
+[2025-06-16 17:16:56] Alert acknowledged at 2025-06-16 17:16:53 by user udg3ji77ctjv1mwzewa3ivdyrwtqga
+[2025-06-16 17:18:26] Flask Pushover Alert Server shut down
+[2025-06-16 17:18:29] Flask Pushover Alert Server started
+[2025-06-16 17:18:59] Invalid JSON in request from 127.0.0.1: 415 Unsupported Media Type: Did not attempt to load JSON data because the request Content-Type was not 'application/json'.
+[2025-06-16 17:18:59] Triggered by IP: 127.0.0.1 | Message: Critical Alert from ServiceNow
+[2025-06-16 17:19:00] Alert SENT at 2025-06-16 17:19:00 | To user: udg3ji77ctjv1mwzewa3ivdyrwtqga | Receipt: ragwh1d7mjkgckpnvz2bitoab84orw | Status: 200
+[2025-06-16 17:20:15] Alert acknowledged at 2025-06-16 17:20:05 by user udg3ji77ctjv1mwzewa3ivdyrwtqga | Receipt: ragwh1d7mjkgckpnvz2bitoab84orw
+[2025-06-16 17:24:53] test triggered from /home
+[2025-06-16 17:24:54] Alert SENT at 2025-06-16 17:24:54 | To user: udg3ji77ctjv1mwzewa3ivdyrwtqga | Receipt: rgysbw1q79irnggz3oq7ov8spiiokp | Status: 200
+[2025-06-16 17:25:38] Alert acknowledged at 2025-06-16 17:25:29 by user udg3ji77ctjv1mwzewa3ivdyrwtqga | Receipt: rgysbw1q79irnggz3oq7ov8spiiokp
+[2025-06-16 17:27:30] Flask Pushover Alert Server shut down
+[2025-06-16 17:27:33] Flask Pushover Alert Server started
+[2025-06-16 17:27:39] test triggered from /home
+[2025-06-16 17:27:40] Alert SENT at 2025-06-16 17:27:40 | To user: udg3ji77ctjv1mwzewa3ivdyrwtqga | Receipt: r996rek6ymszugqgt5by8nhg3xpj8z | Status: 200
+[2025-06-16 17:27:51] Alert acknowledged at 2025-06-16 17:27:47 by user udg3ji77ctjv1mwzewa3ivdyrwtqga | Receipt: r996rek6ymszugqgt5by8nhg3xpj8z
+[2025-06-16 17:27:59] test triggered from /home
+[2025-06-16 17:27:59] Alert SENT at 2025-06-16 17:27:59 | To user: udg3ji77ctjv1mwzewa3ivdyrwtqga | Receipt: rvapjfkmtxntqcpkucve1svfbqk9yr | Status: 200
+[2025-06-16 17:28:12] test triggered from /home
+[2025-06-16 17:28:13] Alert SENT at 2025-06-16 17:28:13 | To user: udg3ji77ctjv1mwzewa3ivdyrwtqga | Receipt: r2xv5frj31rnhr4bg4behdbc9dvzy1 | Status: 200
+[2025-06-16 17:28:24] test triggered from /home
+[2025-06-16 17:28:25] Alert SENT at 2025-06-16 17:28:25 | To user: udg3ji77ctjv1mwzewa3ivdyrwtqga | Receipt: rhyyvk66qegvafkdozti9gsggwvygp | Status: 200
+[2025-06-16 17:28:37] Flask Pushover Alert Server shut down
+[2025-06-16 17:38:02] Flask Pushover Alert Server started
+[2025-06-16 17:38:05] test triggered from /home
+[2025-06-16 17:38:06] Alert SENT at 2025-06-16 17:38:06 | To user: udg3ji77ctjv1mwzewa3ivdyrwtqga | Receipt: rp7chu2c7qkupw7xsj16o6q2k7d4t5 | Status: 200
+[2025-06-16 17:38:08] test triggered from /home
+[2025-06-16 17:38:08] Alert SENT at 2025-06-16 17:38:08 | To user: udg3ji77ctjv1mwzewa3ivdyrwtqga | Receipt: rcqnivst4e53ieaiwdi9aufpr19bj8 | Status: 200
+[2025-06-16 17:38:48] Invalid JSON in request from 127.0.0.1: 415 Unsupported Media Type: Did not attempt to load JSON data because the request Content-Type was not 'application/json'.
+[2025-06-16 17:38:48] Triggered by IP: 127.0.0.1 | Message: Critical Alert from ServiceNow
+[2025-06-16 17:38:48] Alert SENT at 2025-06-16 17:38:48 | To user: udg3ji77ctjv1mwzewa3ivdyrwtqga | Receipt: rmmeuc148nchpbui3zanvygq9sr9yg | Status: 200
+[2025-06-16 17:38:59] Alert acknowledged at 2025-06-16 17:38:55 by user udg3ji77ctjv1mwzewa3ivdyrwtqga | Receipt: rmmeuc148nchpbui3zanvygq9sr9yg
+[2025-06-16 17:39:00] Alert acknowledged at 2025-06-16 17:38:53 by user udg3ji77ctjv1mwzewa3ivdyrwtqga | Receipt: rp7chu2c7qkupw7xsj16o6q2k7d4t5
+[2025-06-16 17:39:00] Alert acknowledged at 2025-06-16 17:38:54 by user udg3ji77ctjv1mwzewa3ivdyrwtqga | Receipt: rcqnivst4e53ieaiwdi9aufpr19bj8
+[2025-06-16 17:39:22] test triggered from /home
+[2025-06-16 17:39:23] Alert SENT at 2025-06-16 17:39:23 | To user: udg3ji77ctjv1mwzewa3ivdyrwtqga | Receipt: rn5gwhkmrt7dppabnqdfcwfutoj46j | Status: 200
+[2025-06-16 17:39:35] Alert acknowledged at 2025-06-16 17:39:26 by user udg3ji77ctjv1mwzewa3ivdyrwtqga | Receipt: rn5gwhkmrt7dppabnqdfcwfutoj46j
+[2025-06-20 09:03:58] Flask Pushover Alert Server started
+[2025-06-20 09:04:15] test triggered from /home
+[2025-06-20 09:04:15] Alert SENT at 2025-06-20 09:04:15 | To user: udg3ji77ctjv1mwzewa3ivdyrwtqga | Receipt: rm1ybkchwtf6f4e45t2khrw9b1i2bb | Status: 200
+[2025-06-20 09:04:26] Alert acknowledged at 2025-06-20 09:04:19 by user udg3ji77ctjv1mwzewa3ivdyrwtqga | Receipt: rm1ybkchwtf6f4e45t2khrw9b1i2bb
+[2025-06-20 09:04:36] Flask Pushover Alert Server shut down
+[2025-06-20 09:04:44] Flask Pushover Alert Server started
+[2025-06-20 09:09:29] Flask Pushover Alert Server started
+[2025-06-20 09:09:41] Flask Pushover Alert Server shut down
+[2025-06-20 09:10:16] Flask Pushover Alert Server started
+[2025-06-20 09:19:55] Flask Pushover Alert Server shut down

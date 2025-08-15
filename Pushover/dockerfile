@@ -1,0 +1,17 @@
+# Bruk et lettvekts Python image som fungerer på ARM (Raspberry Pi)
+FROM python:3.11-slim
+
+# Sett arbeidskatalog
+WORKDIR /app
+
+# Kopier alle filer inn i containeren
+COPY . /app
+
+# Installer avhengigheter
+RUN pip install --no-cache-dir -r requirements-server.txt
+
+# Eksponer porten Flask kjører på
+EXPOSE 5001
+
+# Start applikasjonen
+CMD ["python", "api.py"]
