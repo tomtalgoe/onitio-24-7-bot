@@ -19,7 +19,6 @@ Dette er kun en proof-of-concept for å vurdere Pushover som varslingsløsning. 
 
 ## Config.json
 
-'''json
 {
   "log_file": "alerts.log",
   "log_level": "DEBUG",
