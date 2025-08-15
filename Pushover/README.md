@@ -27,7 +27,7 @@ Dette er kun en proof-of-concept for å vurdere Pushover som varslingsløsning. 
   "pushover_token": "xxxxxxxxxxxxxxxxxxxxxxxxx",
   "pushover_user": "xxxxxxxxxxxxxxxxxxxxxxxxxxx"
 }
-'''
+
 
 ## Kontakt
 
