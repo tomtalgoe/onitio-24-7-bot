@@ -1,0 +1,7 @@
+{
+  "log_file": "alerts.log",
+  "log_level": "DEBUG",
+  "log_format": "%(asctime)s - %(name)s - %(levelname)s - %(message)s",
+  "pushover_token": "akvynr8diii1jmdrxy716kxaew734q",
+  "pushover_user": "udg3ji77ctjv1mwzewa3ivdyrwtqga"
+}   

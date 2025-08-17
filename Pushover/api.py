@@ -11,7 +11,7 @@ app = Flask(__name__)
 
 # Load config on startup
 def load_config():
-    config_path = "server/config.json"
+    config_path = "Pushover/server/config.json"
     if not os.path.exists(config_path):
         raise FileNotFoundError(f"{config_path} not found. Please create it with pushover_token and pushover_user.")
     with open(config_path, "r") as f:
@@ -32,15 +32,32 @@ PUSHOVER_USER = config["pushover_user"]
 LOG_FILE = "alerts.log"
 
 def log_event(entry):
+    # Make sure we always log exactly one line per event
+    if isinstance(entry, dict):
+        text = json.dumps(entry, ensure_ascii=False)
+    else:
+        text = str(entry)
+
+    # Collapse newlines so messages don't break formatting in /log and /log.json
+    text = text.replace("\r", "").replace("\n", " ⏎ ")
+    
+    def _one_line(text: str) -> str:
+        """Gjør multiline-tekst til én linje for pen logging."""
+        return str(text).replace("\r", "").replace("\n", " ⏎ ")
+
+    def _preview(msg: str, max_len: int = 160) -> str:
+        """Kort forhåndsvisning for logging."""
+        flat = _one_line(msg)
+        return (flat[:max_len] + "…") if len(flat) > max_len else flat
+
+
     timestamp = datetime.now().strftime("%Y-%m-%d %H:%M:%S")
-    full_entry = f"[{timestamp}] {entry}\n"
+    full_entry = f"[{timestamp}] {text}\n"
 
-    # Print to console for debugging
     print(full_entry.strip())
-
-    # Append to log file
     with open(LOG_FILE, "a", encoding="utf-8") as f:
         f.write(full_entry)
+
 
 
 def poll_acknowledgment(receipt_id):
@@ -59,7 +76,7 @@ def poll_acknowledgment(receipt_id):
                 log_event(f"Alert acknowledged at {ack_time} by user {PUSHOVER_USER}")
                 return
         time.sleep(10)  # Wait 10 seconds between checks
-    log_event(f"⚠️ Alert not acknowledged after 5 minutes (receipt: {receipt_id})")
+    log_event(f"Alert not acknowledged after 5 minutes (receipt: {receipt_id})")
 
 
 def poll_acknowledgment(receipt_id, user_key):
@@ -119,16 +136,19 @@ def send_pushover_alert(message):
         return 500, {"error": str(e)}
 
 @app.route('/trigger', methods=['POST'])
+def _preview(msg: str, max_len: int = 160) -> str:
+    return (msg.replace("\r", "").replace("\n", " ⏎ ")[:max_len] + "…") if len(msg) > max_len else msg.replace("\r", "").replace("\n", " ⏎ ")
+
+@app.route('/trigger', methods=['POST'])
 def trigger_alarm():
     client_ip = request.remote_addr
-    try:
-        payload = request.json
-        alert_text = payload.get("message", "Critical Alert from ServiceNow [TEST]")
-    except Exception as e:
-        alert_text = "Critical Alert from ServiceNow"
-        log_event(f" Invalid JSON in request from {client_ip}: {str(e)}")
+    payload = request.get_json(silent=True) or {}
 
-    log_event(f"Triggered by IP: {client_ip} | Message: {alert_text}")
+    alert_text = payload.get("message", "Critical Alert from ServiceNow [TEST]")
+
+    # Logg en kort/énlinje preview (unngå multiline-støy)
+    log_event(f"Triggered by IP: {client_ip} | MessagePreview: {_preview(alert_text)}")
+
     status_code, pushover_result = send_pushover_alert(alert_text)
 
     return jsonify({
@@ -136,6 +156,7 @@ def trigger_alarm():
         "status_code": status_code,
         "pushover_response": pushover_result
     }), status_code
+
 
 @app.route('/log', methods=['GET'])
 def show_log():
@@ -146,20 +167,31 @@ def show_log():
         log_content = f.read()
 
     html_content = f"""
-    <html>
-        <head>
-            <title>Alert Log</title>
-            <style>
-                body {{ font-family: monospace; white-space: pre-wrap; background: #111; color: #0f0; padding: 20px; }}
-                h1 {{ color: #0ff; }}
-            </style>
-        </head>
-        <body>
-            <h1>Alert Log</h1>
-            {log_content.replace('<', '&lt;').replace('>', '&gt;')}
-        </body>
-    </html>
-    """
+<html>
+    <head>
+        <title>Alert Log</title>
+        <style>
+            body {{
+                font-family: monospace;
+                white-space: pre-wrap;
+                background: #111;
+                color: #0f0;
+                padding: 20px;
+                margin: 0;
+            }}
+            h1 {{
+                color: #0ff;
+                margin-top: 0;
+            }}
+        </style>
+    </head>
+    <body>
+        <h1>Alert Log</h1>
+{log_content.replace('<', '&lt;').replace('>', '&gt;')}
+    </body>
+</html>
+"""
+
     return html_content
 
 @app.route('/', methods=['GET'])
