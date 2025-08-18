@@ -8,7 +8,8 @@ Formålet med prosjektet var å utforske en automatisert og API-basert løsning 
 ## ⚙️ Teknologier brukt
 
 - Python
-- Python +libraries
+- Python + libraries
+- Flask as web application
 - JSON eventstruktur
 - Slack Webhooks
 - Pushover API
