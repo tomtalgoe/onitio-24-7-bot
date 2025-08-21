@@ -8,24 +8,13 @@ Formålet med prosjektet var å utforske en automatisert og API-basert løsning 
 ## ⚙️ Teknologier brukt
 
 - Python
-- Python +libraries
+- Python + libraries
+- Flask as web application
 - JSON eventstruktur
 - Slack Webhooks
 - Pushover API
-
-```python
-# This is a Python code block
-def greet(name):
-    return f"Hello, {name}!"
-
-print(greet("World"))
-```
 
 ## 📄 Rapport og dokumentasjon
 🗂 Sluttrapporten med alle funn og refleksjoner ligger separat og følger med som PDF eller Word-dokument.
 
 > Dette repoet er ment som en dokumentert teknisk base for videre utvikling eller vurdering.
-
-
-> Notat til meg selv. Under Vasrlingskanaler, GITHUBLINK: hvor vurderingen til romenerne som jeg analyserer.
-> Notat til meg selv. Under Hierarcy parent/child. Code-snippet av hierarcy systemet, python kode + json eksempel.
