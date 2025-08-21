@@ -1,0 +1,79 @@
+tomt@tomt-MS-7E54:~/Programming/Jobb/IT ops/Rapport$ curl -s -H 'Content-Type: application/json' -H 'X-Webhook-Token: 123' \
+  -d '{
+  "event": {
+    "id": "10001",
+    "status": "OK",
+    "name": "CPU > 90%",
+    "severity": "High",
+    "severity_name": "High",
+    "date": "2025-08-21",
+    "time": "23:55:00",
+    "url": "http://zabbix.local/zabbix.php?action=problem.view&eventid=10001",
+    "recovery_date": "2025-08-21",
+    "recovery_time": "23:55:00"
+  },
+  "trigger": {
+    "id": "3001",
+    "name": "CPU load high",
+    "severity": "High",
+    "status": "OK"
+  },
+  "host": { "name": "TestHost", "ip": "10.0.0.10", "dns": "testhost.local" },
+  "message": { "subject": "RESOLVED: CPU load high on TestHost", "body": "Back to normal" }
+}' http://127.0.0.1:8080/zabbix/webhook
+{"status":"received","system_source_id":"Zabbix:10001"}
+tomt@tomt-MS-7E54:~/Programming/Jobb/IT ops/Rapport$ curl http://127.0.0.1:8080/events | jq .
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+100   935  100   935    0     0   560k      0 --:--:-- --:--:-- --:--:--  913k
+[
+  {
+    "contract": null,
+    "error_type": "CPU > 90%",
+    "host": {
+      "dns": "testhost.local",
+      "ip": "10.0.0.10",
+      "name": "TestHost"
+    },
+    "location": null,
+    "raw": {
+      "event": {
+        "date": "2025-08-21",
+        "id": "10001",
+        "name": "CPU > 90%",
+        "recovery_date": "2025-08-21",
+        "recovery_time": "23:55:00",
+        "severity": "High",
+        "severity_name": "High",
+        "status": "OK",
+        "time": "23:55:00",
+        "url": "http://zabbix.local/zabbix.php?action=problem.view&eventid=10001"
+      },
+      "host": {
+        "dns": "testhost.local",
+        "ip": "10.0.0.10",
+        "name": "TestHost"
+      },
+      "message": {
+        "body": "Back to normal",
+        "subject": "RESOLVED: CPU load high on TestHost"
+      },
+      "trigger": {
+        "id": "3001",
+        "name": "CPU load high",
+        "severity": "High",
+        "status": "OK"
+      }
+    },
+    "resolution_link": "http://zabbix.local/zabbix.php?action=problem.view&eventid=10001",
+    "severity": "High",
+    "short_description": {
+      "body": "Back to normal",
+      "subject": "RESOLVED: CPU load high on TestHost"
+    },
+    "source_system": "Zabbix",
+    "status": "OK",
+    "system_source_id": "Zabbix:10001",
+    "timestamp": "2025-08-21T23:55:00Z"
+  }
+]
