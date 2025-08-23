@@ -106,9 +106,3 @@ Eksempel:
   }
 ]
 ```
-
-## Videre arbeid
-- Integrere `/events`-output direkte mot ServiceNow API (f.eks. via Scripted REST API).  
-- Implementere persistens (f.eks. SQLite/Postgres) i stedet for minne.  
-- Legge på logging, retries og mer robust autentisering (OAuth2).  
-- Standardisere baseline på tvers av flere overvåkningsverktøy.  
